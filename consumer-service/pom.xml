@@ -20,7 +20,7 @@
     <maven.compiler.source>21</maven.compiler.source>
     <maven.compiler.target>21</maven.compiler.target>
 
-    <camel.version>4.14.1</camel.version>
+    <camel.version>4.14.8</camel.version>
     <protobuf-java.version>4.29.2</protobuf-java.version>
     <event-definition.version>1.0-SNAPSHOT</event-definition.version>
   </properties>
